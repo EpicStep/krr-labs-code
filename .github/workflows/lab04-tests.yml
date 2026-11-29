@@ -12,9 +12,9 @@ jobs:
       run:
         working-directory: lab04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v5
         with:
           dotnet-version: 8.0.x
 
@@ -42,7 +42,7 @@ jobs:
           cat coverage-report/SummaryGithub.md >> $GITHUB_STEP_SUMMARY
           python3 ../.github/scripts/coverage_summary.py
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: coverage-report
