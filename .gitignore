@@ -3,3 +3,5 @@ obj/
 *.user
 .vs/
 *.db
+TestResults/
+coverage-report/
