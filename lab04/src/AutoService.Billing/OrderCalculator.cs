@@ -8,7 +8,7 @@ namespace AutoService.Billing;
 public class OrderCalculator
 {
     // Наценка за работу в воскресенье
-    public const decimal SundaySurcharge = 1.1m;
+    public static readonly decimal SundaySurcharge = 1.1m;
 
     private readonly IPriceList _prices;
     private readonly IPartsStock _stock;

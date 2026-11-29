@@ -9,6 +9,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoService.Billing", "src\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoService.Billing.App", "src\AutoService.Billing.App\AutoService.Billing.App.csproj", "{D0D424E9-CAA4-4177-8739-0C64975E724B}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoService.Billing.Tests", "tests\AutoService.Billing.Tests\AutoService.Billing.Tests.csproj", "{6D2B9F3E-4C1A-4F7B-9A55-2E1B7C0D8A11}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,9 +30,14 @@ Global
 		{D0D424E9-CAA4-4177-8739-0C64975E724B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D0D424E9-CAA4-4177-8739-0C64975E724B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D0D424E9-CAA4-4177-8739-0C64975E724B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D2B9F3E-4C1A-4F7B-9A55-2E1B7C0D8A11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D2B9F3E-4C1A-4F7B-9A55-2E1B7C0D8A11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D2B9F3E-4C1A-4F7B-9A55-2E1B7C0D8A11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D2B9F3E-4C1A-4F7B-9A55-2E1B7C0D8A11}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{C70B919C-1278-465E-9EFB-E0488E5D09BE} = {A539A622-E3FD-4675-A684-9B47E2FC390C}
 		{D0D424E9-CAA4-4177-8739-0C64975E724B} = {A539A622-E3FD-4675-A684-9B47E2FC390C}
+		{6D2B9F3E-4C1A-4F7B-9A55-2E1B7C0D8A11} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
