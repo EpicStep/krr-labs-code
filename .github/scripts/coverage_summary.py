@@ -14,3 +14,8 @@ for cls in root.iter("class"):
     if missed:
         print("::warning title=Not covered::%s, lines %s"
               % (cls.get("filename"), ", ".join(sorted(set(missed), key=int))))
+
+# Сборка падает, если покрытие меньше 100%
+if root.get("line-rate") != "1" or root.get("branch-rate") != "1":
+    print("::error title=Coverage::coverage is below 100%")
+    raise SystemExit(1)
