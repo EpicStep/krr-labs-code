@@ -25,25 +25,4 @@ jobs:
         run: dotnet build Billing.sln --no-restore -c Release
 
       - name: Test
-        run: |
-          set -o pipefail
-          dotnet test Billing.sln --no-build -c Release --collect:"XPlat Code Coverage" --results-directory ./TestResults --logger "console;verbosity=normal" | tee test.log
-          grep -E "Total tests:|Passed:|Failed:" test.log | tr -s ' ' | tr '\n' ' ' | sed 's/^/::notice title=Tests::/'; echo
-
-      - name: Show failed tests
-        if: failure()
-        run: grep -E "^\s+Failed " test.log | sed 's/^ */::error title=Failed test::/' || true
-
-      - name: Coverage report
-        if: always()
-        run: |
-          dotnet tool install -g dotnet-reportgenerator-globaltool
-          reportgenerator -reports:"TestResults/**/coverage.cobertura.xml" -targetdir:coverage-report -reporttypes:"Html;MarkdownSummaryGithub"
-          cat coverage-report/SummaryGithub.md >> $GITHUB_STEP_SUMMARY
-          python3 ../.github/scripts/coverage_summary.py
-
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: coverage-report
-          path: lab04/coverage-report
+        run: dotnet test Billing.sln --no-build -c Release --collect:"XPlat Code Coverage"
