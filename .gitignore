@@ -4,4 +4,3 @@ obj/
 .vs/
 *.db
 TestResults/
-coverage-report/
