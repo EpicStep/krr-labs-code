@@ -28,7 +28,7 @@ jobs:
         run: |
           set -o pipefail
           dotnet test Billing.sln --no-build -c Release --collect:"XPlat Code Coverage" --results-directory ./TestResults --logger "console;verbosity=normal" | tee test.log
-          grep -E "(Passed|Failed)! " test.log | sed 's/^ */::notice title=Tests::/'
+          grep -E "Total tests:|Passed:|Failed:" test.log | tr -s ' ' | tr '\n' ' ' | sed 's/^/::notice title=Tests::/'; echo
 
       - name: Show failed tests
         if: failure()
